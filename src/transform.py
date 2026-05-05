@@ -1,7 +1,7 @@
 import pandas as pd
 import random
 import numpy as np
-from helpers import is_valid_cdr3, shuffle_cdr3, encode_sequence_full, build_kmer_matrix, encode_sequence
+from src.helpers import is_valid_cdr3, shuffle_cdr3, encode_sequence_full, build_kmer_matrix, encode_sequence
 from sklearn.preprocessing import LabelEncoder
 
 # Separate length constants for CDR3 (~15 aa) and short peptides (~9 aa MHC epitopes)
