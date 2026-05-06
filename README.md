@@ -1,6 +1,9 @@
 # Antigen Specificity Prediction
 
-This repository contains a machine learning pipeline for predicting T-cell receptor (TCR) antigen specificity using data from VDJdb. It processes TCR beta (TRB) sequences, generates appropriate negative samples (such as shuffled CDR3s or mismatched pairs), extracts meaningful features, and trains classification models (like XGBoost, Random Forest, and Logistic Regression) to predict TCR-epitope binding.
+This repository presents a tutorial-style machine learning pipeline for predicting T-cell receptor (TCR) antigen specificity using VDJdb data.
+**Note**: It is designed as a learning and exploration resource, and does not represent a fully optimized or production-ready model.
+. It processes TCR beta (TRB) sequences, generates appropriate negative samples (such as shuffled CDR3s or mismatched pairs), extracts meaningful features, and trains classification models (like XGBoost, Random Forest, and Logistic Regression) to predict TCR-epitope binding.
+The dataset has downloaded from VDJdb.
 
 ## Project Structure
 
